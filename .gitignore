@@ -1,0 +1,11 @@
+# Python Virtual Environments
+venv/
+env/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore Mac hidden files (if your teammates use Macs)
+.DS_Store
